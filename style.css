@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  color: #4a5bdc;
+  text-align: center;
+}
+
+label {
+  margin-top: 15px;
+  display: block;
+  font-weight: bold;
+}
+
+select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #4a5bdc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#voiceBtn {
+  background: #ff4081;
+  margin-top: 10px;
+}
+
+#voiceStatus {
+  font-size: 14px;
+}
+
+#speakBtn {
+  margin-top: 10px;
+  background: #4caf50;
+  color: white;
+}
+
+.output {
+  margin-top: 20px;
+  background: #eef1ff;
+  padding: 10px;
+}
